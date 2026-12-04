@@ -1,0 +1,476 @@
+{
+  "release": "D",
+  "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+  "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+  "bundletool_version": "1.18.3",
+  "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+  "modules": [
+    "manual",
+    "diagnosis",
+    "report"
+  ],
+  "size_field": "max_bytes",
+  "device": {
+    "sdkVersion": 37,
+    "supportedAbis": [
+      "x86_64",
+      "arm64-v8a"
+    ],
+    "screenDensity": 420,
+    "supportedLocales": [
+      "en-US"
+    ]
+  },
+  "policies": [
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P000",
+      "install_time": [],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1075291,
+        1075291
+      ],
+      "states": [
+        {
+          "installed": [],
+          "min_bytes": 1075291,
+          "max_bytes": 1075291
+        },
+        {
+          "installed": [
+            "report"
+          ],
+          "min_bytes": 1088251,
+          "max_bytes": 1088251
+        },
+        {
+          "installed": [
+            "diagnosis"
+          ],
+          "min_bytes": 1085995,
+          "max_bytes": 1085995
+        },
+        {
+          "installed": [
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1098955,
+          "max_bytes": 1098955
+        },
+        {
+          "installed": [
+            "manual"
+          ],
+          "min_bytes": 1084053,
+          "max_bytes": 1084053
+        },
+        {
+          "installed": [
+            "manual",
+            "report"
+          ],
+          "min_bytes": 1097013,
+          "max_bytes": 1097013
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis"
+          ],
+          "min_bytes": 1094757,
+          "max_bytes": 1094757
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107717,
+          "max_bytes": 1107717
+        }
+      ],
+      "artifacts": {
+        "app.aab": "5b9a4487589c4bfe5603eb5b7a9a8be91326880a452953f2058f5fe14f9b893d",
+        "device.apks": "e4b9f0b60c459bee427dced746947e141617769669f8b7d4afdd247e48e61a7b",
+        "local.apks": "c9192046f768358e942dd093ff96324f18d24e076d06fed5bff86501bae54111"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P001",
+      "install_time": [
+        "report"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=report",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1088287,
+        1088287
+      ],
+      "states": [
+        {
+          "installed": [
+            "report"
+          ],
+          "min_bytes": 1088287,
+          "max_bytes": 1088287
+        },
+        {
+          "installed": [
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1098991,
+          "max_bytes": 1098991
+        },
+        {
+          "installed": [
+            "manual",
+            "report"
+          ],
+          "min_bytes": 1097049,
+          "max_bytes": 1097049
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107753,
+          "max_bytes": 1107753
+        }
+      ],
+      "artifacts": {
+        "app.aab": "c5b221ca3fe046c5523e40218f145c14d4b0ffdec799dbc77f3d70d1f6a159a2",
+        "device.apks": "ba8225fa8888eb8a1d5295753703a412be06c8633e7ff3b67bd5de253a1ebaa6",
+        "local.apks": "2dffdc89916d71cdf319855b4b6dd6c29fe483ac809eda9dd637ada818523767"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P010",
+      "install_time": [
+        "diagnosis"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=diagnosis",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1086038,
+        1086038
+      ],
+      "states": [
+        {
+          "installed": [
+            "diagnosis"
+          ],
+          "min_bytes": 1086038,
+          "max_bytes": 1086038
+        },
+        {
+          "installed": [
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1098998,
+          "max_bytes": 1098998
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis"
+          ],
+          "min_bytes": 1094800,
+          "max_bytes": 1094800
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107760,
+          "max_bytes": 1107760
+        }
+      ],
+      "artifacts": {
+        "app.aab": "c88fcc0ebc569b5884692b1dd456bf8b68a24cef6af77c60760ad6a266f756af",
+        "device.apks": "b2af18d3197fb5bc99fc124c25567b58cd7a4ba552d78d1952e683d6c1b374d7",
+        "local.apks": "a60a9ea94ac04cb856c17602522354cfcfc2ea7d4692eb3f219997ec660ce46a"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P011",
+      "install_time": [
+        "diagnosis",
+        "report"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=diagnosis,report",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1099034,
+        1099034
+      ],
+      "states": [
+        {
+          "installed": [
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1099034,
+          "max_bytes": 1099034
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107796,
+          "max_bytes": 1107796
+        }
+      ],
+      "artifacts": {
+        "app.aab": "4f0d961a8abd42c26dd795c4df289cb442e37554bd4dbd872691dbe730632cb8",
+        "device.apks": "e06607c71575c46e9265925c4a6c07c4974479aaf2ed66d0766f50461dc14dc9",
+        "local.apks": "520829029ca26812c1345974675dc5fa2d5b90740380adf98f8d12e21414d8d2"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P100",
+      "install_time": [
+        "manual"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=manual",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1084097,
+        1084097
+      ],
+      "states": [
+        {
+          "installed": [
+            "manual"
+          ],
+          "min_bytes": 1084097,
+          "max_bytes": 1084097
+        },
+        {
+          "installed": [
+            "manual",
+            "report"
+          ],
+          "min_bytes": 1097057,
+          "max_bytes": 1097057
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis"
+          ],
+          "min_bytes": 1094801,
+          "max_bytes": 1094801
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107761,
+          "max_bytes": 1107761
+        }
+      ],
+      "artifacts": {
+        "app.aab": "2248100c941ea74e2cabb1f0476456139965aa0f722367c535d4e6afbebc5063",
+        "device.apks": "b8d9d6f8046eddf74f005514145d8bf9ff6b77ec39a57b4350ed970a3185b223",
+        "local.apks": "606866492c4681f8360a73b6402cd27314c7f23f235a6bb2e447c7b751fde871"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P101",
+      "install_time": [
+        "manual",
+        "report"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=manual,report",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1097093,
+        1097093
+      ],
+      "states": [
+        {
+          "installed": [
+            "manual",
+            "report"
+          ],
+          "min_bytes": 1097093,
+          "max_bytes": 1097093
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107797,
+          "max_bytes": 1107797
+        }
+      ],
+      "artifacts": {
+        "app.aab": "845c6451c2424a43074e6d6dc9c8c352516a25aff8d964fd8ebca6cb623849ce",
+        "device.apks": "42d2c6c6710c4558b965b767f2e78cb817cfc649f21af7680fea921b739d2d76",
+        "local.apks": "19046fec7c710ed1910371683ea913b85a4966d020e8b18e49905564537b7951"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P110",
+      "install_time": [
+        "manual",
+        "diagnosis"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=manual,diagnosis",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1094844,
+        1094844
+      ],
+      "states": [
+        {
+          "installed": [
+            "manual",
+            "diagnosis"
+          ],
+          "min_bytes": 1094844,
+          "max_bytes": 1094844
+        },
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107804,
+          "max_bytes": 1107804
+        }
+      ],
+      "artifacts": {
+        "app.aab": "16dd9b05fafa1556e962f9aed69e03881745315763152488bc8e860a941442c1",
+        "device.apks": "de9cbb4c0c32de3b71fbfcf12a94dff7a086a173896a9e42fa5a7f1a7f57598c",
+        "local.apks": "28dfe1f16186e0fa8318d7b17959e40544899fae3486988e3fc3fceda45905e6"
+      }
+    },
+    {
+      "release": "D",
+      "source_sha256": "f779565a3a2b00d3b80f0e831960f752a0048744872eb6f313a2aee8915af024",
+      "device_spec_sha256": "bf9b74e125fc4bc94169628587a1ac4c0a44c671fa09bb1836a25bb095b28f85",
+      "bundletool_version": "1.18.3",
+      "bundletool_sha256": "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29",
+      "policy": "P111",
+      "install_time": [
+        "manual",
+        "diagnosis",
+        "report"
+      ],
+      "gradle_arguments": [
+        ":app:bundleRelease",
+        "-PstudyVariant=D",
+        "-PinstallTimeModules=manual,diagnosis,report",
+        "--console=plain",
+        "--offline"
+      ],
+      "initial": [
+        1107840,
+        1107840
+      ],
+      "states": [
+        {
+          "installed": [
+            "manual",
+            "diagnosis",
+            "report"
+          ],
+          "min_bytes": 1107840,
+          "max_bytes": 1107840
+        }
+      ],
+      "artifacts": {
+        "app.aab": "c8abf6c61ec0901ade01def3fb032ab92dcef191460f6299185fd9483ace86ac",
+        "device.apks": "60437b3a1826abc8f0e4775a7a3e89b1ac3e76f468f344cc3b4b517e2896f021",
+        "local.apks": "cafa1de4298a34f5e107710a1dd1bdd8c42b0a8ebfe5ae56a3941d7c034c0fe7"
+      }
+    }
+  ]
+}

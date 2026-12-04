@@ -1,0 +1,14 @@
+# Tệp tạm của Office và hệ điều hành
+~$*
+Thumbs.db
+.DS_Store
+
+# Tệp dùng để dựng slide và tài liệu làm việc riêng
+/.codex-slide-nhom9/
+/CONTEXT.md
+/thông tin về môn học.md
+
+# Tài liệu tham khảo của các nhóm khác
+/báo cáo các nhóm/
+/slide thuyết trình các nhóm/
+/báo-cáo-các-nhóm-research.md

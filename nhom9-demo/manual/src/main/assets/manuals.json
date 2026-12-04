@@ -1,0 +1,32 @@
+{
+  "TB-01": {
+    "title": "Hồ sơ bơm tuần hoàn",
+    "reference": "TL-01 · Cụm cấp nước",
+    "steps": [
+      "Đối chiếu mã TB-01 trên nhãn thiết bị với mã đang mở trong ca.",
+      "Quan sát vỏ bơm và khu vực xung quanh từ vị trí kiểm tra.",
+      "Ghi lại mã chỉ báo và hiện tượng quan sát được trong checklist."
+    ],
+    "handoff": "Nếu có bất thường, lưu mô tả và chuyển ca cho người phụ trách thiết bị."
+  },
+  "TB-02": {
+    "title": "Hồ sơ quạt thông gió",
+    "reference": "TL-02 · Khu lắp ráp",
+    "steps": [
+      "Đối chiếu mã TB-02 và vị trí của quạt với danh mục thiết bị.",
+      "Quan sát tình trạng lưới che và bề mặt bên ngoài.",
+      "Ghi lại trạng thái hiển thị và các dấu hiệu khác thường."
+    ],
+    "handoff": "Lưu ghi chú vào ca để người phụ trách quyết định bước xử lý."
+  },
+  "TB-03": {
+    "title": "Hồ sơ băng tải phân loại",
+    "reference": "TL-03 · Dây chuyền 01",
+    "steps": [
+      "Đối chiếu mã TB-03 tại khu vực phân loại với thiết bị trong ca.",
+      "Quan sát tấm che, nhãn và đèn chỉ báo từ vị trí kiểm tra.",
+      "Ghi lại đoạn dây chuyền và thời điểm ghi nhận nếu có bất thường."
+    ],
+    "handoff": "Lưu tình trạng vào ca để bàn giao cho người phụ trách dây chuyền."
+  }
+}

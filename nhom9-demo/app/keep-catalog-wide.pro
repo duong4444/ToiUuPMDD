@@ -1,0 +1,1 @@
+-keep class vn.nhom9.baotri.catalog.** { *; }

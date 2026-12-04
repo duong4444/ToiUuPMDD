@@ -1,0 +1,31 @@
+[
+  {
+    "id": "TB-01",
+    "name": "Bơm tuần hoàn",
+    "location": "Xưởng A · Cụm cấp nước",
+    "points": [
+      {"id": "housing", "label": "Vỏ bơm và điểm gá"},
+      {"id": "indicator", "label": "Chỉ báo trạng thái"},
+      {"id": "record", "label": "Ghi nhận tình trạng thiết bị"}
+    ]
+  },
+  {
+    "id": "TB-02",
+    "name": "Quạt thông gió",
+    "location": "Xưởng B · Khu lắp ráp",
+    "points": [
+      {"id": "guard", "label": "Lưới che và bề mặt ngoài"},
+      {"id": "indicator", "label": "Chỉ báo trạng thái"},
+      {"id": "record", "label": "Ghi nhận tình trạng thiết bị"}
+    ]
+  },
+  {
+    "id": "TB-03",
+    "name": "Băng tải phân loại",
+    "points": [
+      {"id": "cover", "label": "Tấm che và nhãn thiết bị"},
+      {"id": "indicator", "label": "Chỉ báo trạng thái"},
+      {"id": "record", "label": "Ghi nhận tình trạng thiết bị"}
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "root": "indicator",
+  "nodes": {
+    "indicator": {
+      "question": "Chỉ báo thiết bị hiện cảnh báo?",
+      "yes": "repeat",
+      "no": "exterior"
+    },
+    "repeat": {
+      "question": "Cảnh báo đã lặp lại trong ca này?",
+      "yes": "escalate",
+      "no": "record"
+    },
+    "exterior": {
+      "question": "Vỏ hoặc tấm che có dấu hiệu bất thường?",
+      "yes": "inspect",
+      "no": "normal"
+    },
+    "escalate": {
+      "outcome": "Chuyển ca cho kỹ thuật viên",
+      "detail": "Ghi lại mã cảnh báo và thời điểm lặp lại để bàn giao."
+    },
+    "record": {
+      "outcome": "Ghi nhận cảnh báo",
+      "detail": "Ghi lại mã chỉ báo và thời điểm xuất hiện trong ca bảo trì."
+    },
+    "inspect": {
+      "outcome": "Bàn giao kiểm tra ngoại quan",
+      "detail": "Mô tả khu vực có dấu hiệu bất thường và đính kèm ảnh trong biên bản."
+    },
+    "normal": {
+      "outcome": "Tiếp tục checklist",
+      "detail": "Tiếp tục ghi nhận và lưu kết quả kiểm tra trong ca."
+    }
+  }
+}

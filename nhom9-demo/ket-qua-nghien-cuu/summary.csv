@@ -1,0 +1,15 @@
+policy,module,stage,condition,planned,successful,failed,blocked,tap_to_ready_median_ms,tap_to_ready_p90_ms,request_to_installed_median_ms,request_to_installed_p90_ms,install_requests
+P001,diagnosis,first_open,on_demand,20,20,0,0,3176.0,3213,3011.5,3022,20
+P001,diagnosis,reopen_same_process,cached_on_demand,20,19,1,1,360,610,,,0
+P001,manual,first_open,on_demand,20,20,0,0,3140.5,3161,3019.0,3023,20
+P001,manual,reopen_same_process,cached_on_demand,20,20,0,0,230.0,333,,,0
+P001,report,first_open,preinstalled,20,19,1,0,568,677,,,0
+P001,report,reopen_after_restart,preinstalled,20,17,3,3,444,497,,,0
+P001,report,reopen_same_process,preinstalled,20,17,3,1,368,583,,,0
+P100,diagnosis,first_open,on_demand,20,19,1,0,3186,3243,3020,3029,19
+P100,diagnosis,reopen_same_process,cached_on_demand,20,18,2,2,479.0,644,,,0
+P100,manual,first_open,preinstalled,20,20,0,0,201.5,224,,,0
+P100,manual,reopen_same_process,preinstalled,20,19,1,1,222,350,,,0
+P100,report,first_open,on_demand,20,18,2,1,3261.0,3373,3011.0,3021,18
+P100,report,reopen_after_restart,cached_on_demand,20,17,3,3,453,505,,,0
+P100,report,reopen_same_process,cached_on_demand,20,17,3,2,446,657,,,0

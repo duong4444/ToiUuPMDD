@@ -1,0 +1,98 @@
+{
+  "device": {
+    "avd": "Nhom9_API37",
+    "android_release": "17",
+    "android_api": 37,
+    "device_build": "google/sdk_gphone16k_x86_64/emu64xa16k:17/CP21.260330.012/15545953:user/dev-keys",
+    "model": "sdk_gphone16k_x86_64",
+    "abi": "x86_64",
+    "screen_size": "Physical size: 1080x2424",
+    "screen_density": "Physical density: 420"
+  },
+  "policy": "P001",
+  "local_apks_sha256": "70e82090ed5972ad1d2da4073ba3ef6261fdf247f821e62bf30f0af9239db9b1",
+  "local_testing": true,
+  "scenarios": {
+    "offline": {
+      "completed_checklist_restored": true,
+      "default_network": "none",
+      "preinstalled_pdf_opened": true,
+      "pdf_trace": [
+        [
+          "tap",
+          498158
+        ],
+        [
+          "already_installed",
+          498159
+        ],
+        [
+          "ready",
+          498746
+        ]
+      ]
+    },
+    "failure_retry": {
+      "fault": "withheld local diagnosis APK",
+      "error_label": "Cài đặt thất bại (mã -2).",
+      "checklist_retained": true,
+      "retry_ready": true,
+      "trace": [
+        [
+          "tap",
+          520040
+        ],
+        [
+          "request",
+          520042
+        ],
+        [
+          "failed",
+          520059
+        ],
+        [
+          "tap",
+          526046
+        ],
+        [
+          "request",
+          526048
+        ],
+        [
+          "installed",
+          529118
+        ],
+        [
+          "ready",
+          529412
+        ]
+      ]
+    },
+    "duplicate_background": {
+      "attempted_taps": 2,
+      "foreground_changed_during_install": true,
+      "foreground_app_during_install": "Android Settings",
+      "request_count": 1,
+      "ready_count": 1,
+      "same_process": true,
+      "trace": [
+        [
+          "tap",
+          536405
+        ],
+        [
+          "request",
+          536406
+        ],
+        [
+          "installed",
+          539415
+        ],
+        [
+          "ready",
+          539526
+        ]
+      ]
+    }
+  }
+}

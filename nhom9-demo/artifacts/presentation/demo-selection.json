@@ -1,0 +1,20 @@
+{
+  "purpose": "Lựa chọn dùng để diễn tập bản trình diễn Nhóm 9",
+  "evaluations": [
+    {
+      "network": "slow",
+      "budget_bytes": 1088500,
+      "methods": {
+        "selector": "P001"
+      },
+      "candidates": {
+        "P001": {
+          "install_time": [
+            "report"
+          ],
+          "local_apks_sha256": "70e82090ed5972ad1d2da4073ba3ef6261fdf247f821e62bf30f0af9239db9b1"
+        }
+      }
+    }
+  ]
+}

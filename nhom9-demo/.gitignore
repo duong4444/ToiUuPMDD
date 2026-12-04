@@ -1,0 +1,31 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+__pycache__/
+*.pyc
+*.jks
+*.keystore
+keystore.properties
+
+# Các lần dựng và kết quả chạy lại được tạo trên máy từng thành viên.
+/artifacts/**
+
+# Công cụ, cấu hình máy ảo và ma trận đầu vào cho bộ chọn.
+!/artifacts/pilot/
+!/artifacts/pilot/bundletool-all-1.18.3.jar
+!/artifacts/pilot/android17-device.json
+!/artifacts/delivery-matrix/
+!/artifacts/delivery-matrix/matrix.json
+
+# Bộ cài P001 và tư liệu diễn tập đã dùng cho buổi báo cáo.
+!/artifacts/presentation/
+!/artifacts/presentation/P001/
+!/artifacts/presentation/P001/local.apks
+!/artifacts/presentation/demo-selection.json
+!/artifacts/presentation/nhom9-trang-chu.png
+!/artifacts/presentation/rehearsal/
+!/artifacts/presentation/rehearsal/*.png
+!/artifacts/presentation/rehearsal/android17-demo.json
