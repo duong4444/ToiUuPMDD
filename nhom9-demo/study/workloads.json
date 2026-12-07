@@ -1,5 +1,6 @@
 {
   "source": "Kịch bản mô phỏng do Nhóm 9 thiết kế. Mỗi mẫu có số lần lặp cố định và mỗi ca bắt đầu từ trạng thái cài mới.",
+  "_comment": "selection gồm 8 mẫu dùng để chọn tính năng cài sẵn (162 ca). holdout gồm 8 mẫu khác dùng để đánh giá sau khi đã chọn (156 ca). count là số lần lặp của từng mẫu.",
   "required_install_time": [],
   "budgets_bytes": [
     1088500,
@@ -18,83 +19,99 @@
   ],
   "templates": {
     "selection": [
-      { "id": "routine-check", "count": 28, "mandatory": true, "steps": [
+      { "_comment": "Kiểm tra thiết bị và lưu nháp khi mất mạng.",
+        "id": "routine-check", "count": 28, "mandatory": true, "steps": [
         {"name": "inspect", "requires": [], "online": false},
         {"name": "save-draft", "requires": [], "online": false}
       ] },
-      { "id": "manual-read", "count": 54, "mandatory": true, "steps": [
+      { "_comment": "Mở thiết bị, đọc hướng dẫn rồi đánh dấu mục đã kiểm tra.",
+        "id": "manual-read", "count": 54, "mandatory": true, "steps": [
         {"name": "open-equipment", "requires": [], "online": true},
         {"name": "read-manual", "requires": ["manual"], "online": true},
         {"name": "mark-inspection", "requires": [], "online": true}
       ] },
-      { "id": "manual-reopen-offline", "count": 16, "mandatory": true, "steps": [
+      { "_comment": "Đọc hướng dẫn khi còn mạng, mở lại khi mất mạng rồi lưu nháp.",
+        "id": "manual-reopen-offline", "count": 16, "mandatory": true, "steps": [
         {"name": "read-manual", "requires": ["manual"], "online": true},
         {"name": "disconnect-and-reopen", "requires": ["manual"], "online": false},
         {"name": "save-draft", "requires": [], "online": false}
       ] },
-      { "id": "diagnose-only", "count": 15, "mandatory": true, "steps": [
+      { "_comment": "Kiểm tra thiết bị, làm theo cây câu hỏi chẩn đoán và lưu kết quả.",
+        "id": "diagnose-only", "count": 15, "mandatory": true, "steps": [
         {"name": "inspect", "requires": [], "online": true},
         {"name": "follow-decision-tree", "requires": ["diagnosis"], "online": true},
         {"name": "save-result", "requires": [], "online": true}
       ] },
-      { "id": "diagnose-then-pdf", "count": 22, "mandatory": true, "steps": [
+      { "_comment": "Chẩn đoán rồi xuất PDF.",
+        "id": "diagnose-then-pdf", "count": 22, "mandatory": true, "steps": [
         {"name": "follow-decision-tree", "requires": ["diagnosis"], "online": true},
         {"name": "export-report", "requires": ["report"], "online": true}
       ] },
-      { "id": "premount-diagnosis-and-report", "count": 11, "mandatory": true, "steps": [
+      { "_comment": "Dùng chẩn đoán và PDF để chuẩn bị bàn giao, xem lại PDF khi mất mạng.",
+        "id": "premount-diagnosis-and-report", "count": 11, "mandatory": true, "steps": [
         {"name": "prepare-handoff", "requires": ["diagnosis", "report"], "online": true},
         {"name": "review-when-disconnected", "requires": ["report"], "online": false}
       ] },
-      { "id": "full-lifecycle", "count": 12, "mandatory": true, "steps": [
+      { "_comment": "Đọc tài liệu, chẩn đoán, xem lại tài liệu rồi xuất PDF.",
+        "id": "full-lifecycle", "count": 12, "mandatory": true, "steps": [
         {"name": "consult-manual", "requires": ["manual"], "online": true},
         {"name": "diagnose", "requires": ["diagnosis"], "online": true},
         {"name": "revisit-manual", "requires": ["manual"], "online": true},
         {"name": "export-report", "requires": ["report"], "online": true}
       ] },
-      { "id": "optional-report-offline", "count": 4, "mandatory": false, "steps": [
+      { "_comment": "Kiểm tra tại chỗ rồi yêu cầu xuất PDF khi đang mất mạng.",
+        "id": "optional-report-offline", "count": 4, "mandatory": false, "steps": [
         {"name": "inspect-local", "requires": [], "online": false},
         {"name": "export-without-network", "requires": ["report"], "online": false}
       ] }
     ],
     "holdout": [
-      { "id": "offline-history-and-checklist", "count": 29, "mandatory": true, "steps": [
+      { "_comment": "Xem lịch sử, tạo ca mới và hoàn tất danh sách kiểm tra khi mất mạng.",
+        "id": "offline-history-and-checklist", "count": 29, "mandatory": true, "steps": [
         {"name": "read-history", "requires": [], "online": false},
         {"name": "start-new-case", "requires": [], "online": false},
         {"name": "finish-checklist", "requires": [], "online": false}
       ] },
-      { "id": "remote-guidance", "count": 39, "mandatory": true, "steps": [
+      { "_comment": "Đọc và lưu hướng dẫn khi còn mạng, sau đó tiếp tục kiểm tra khi mất mạng.",
+        "id": "remote-guidance", "count": 39, "mandatory": true, "steps": [
         {"name": "choose-equipment", "requires": [], "online": true},
         {"name": "read-and-save-manual", "requires": ["manual"], "online": true},
         {"name": "resume-checklist", "requires": [], "online": false}
       ] },
-      { "id": "manual-after-inspection", "count": 22, "mandatory": true, "steps": [
+      { "_comment": "Đánh dấu mục kiểm tra khi mất mạng, có mạng trở lại thì đọc hướng dẫn.",
+        "id": "manual-after-inspection", "count": 22, "mandatory": true, "steps": [
         {"name": "mark-local-checkpoints", "requires": [], "online": false},
         {"name": "restore-connection", "requires": [], "online": true},
         {"name": "read-manual", "requires": ["manual"], "online": true},
         {"name": "finish", "requires": [], "online": true}
       ] },
-      { "id": "return-to-diagnosis-offline", "count": 14, "mandatory": true, "steps": [
+      { "_comment": "Mở chẩn đoán khi còn mạng, sau đó mất mạng và mở lại.",
+        "id": "return-to-diagnosis-offline", "count": 14, "mandatory": true, "steps": [
         {"name": "open-diagnosis", "requires": ["diagnosis"], "online": true},
         {"name": "disconnect", "requires": [], "online": true},
         {"name": "reopen-diagnosis", "requires": ["diagnosis"], "online": false}
       ] },
-      { "id": "pdf-and-diagnosis", "count": 21, "mandatory": true, "steps": [
+      { "_comment": "Xem lại ca trước, dùng PDF và chẩn đoán để rà soát rồi lưu.",
+        "id": "pdf-and-diagnosis", "count": 21, "mandatory": true, "steps": [
         {"name": "review-prior-case", "requires": [], "online": true},
         {"name": "review-pdf-then-correct", "requires": ["report", "diagnosis"], "online": true},
         {"name": "return-and-save", "requires": [], "online": true}
       ] },
-      { "id": "report-after-consulting-manual", "count": 14, "mandatory": true, "steps": [
+      { "_comment": "Đọc hướng dẫn, xuất PDF khi còn mạng, rồi mở lại PDF khi mất mạng.",
+        "id": "report-after-consulting-manual", "count": 14, "mandatory": true, "steps": [
         {"name": "consult-manual", "requires": ["manual"], "online": true},
         {"name": "export", "requires": ["report"], "online": true},
         {"name": "reopen-pdf-offline", "requires": ["report"], "online": false}
       ] },
-      { "id": "full-recovery", "count": 12, "mandatory": true, "steps": [
+      { "_comment": "Khôi phục ca khi mất mạng, sau đó có mạng để chẩn đoán, đọc tài liệu và xuất PDF.",
+        "id": "full-recovery", "count": 12, "mandatory": true, "steps": [
         {"name": "restore-case", "requires": [], "online": false},
         {"name": "follow-decision-tree", "requires": ["diagnosis"], "online": true},
         {"name": "open-manual", "requires": ["manual"], "online": true},
         {"name": "create-report", "requires": ["report"], "online": true}
       ] },
-      { "id": "optional-no-connection", "count": 5, "mandatory": false, "steps": [
+      { "_comment": "Xem lịch sử khi mất mạng, tra hướng dẫn lúc có mạng, đến lúc cần PDF lại mất mạng.",
+        "id": "optional-no-connection", "count": 5, "mandatory": false, "steps": [
         {"name": "read-history", "requires": [], "online": false},
         {"name": "consult-manual-during-connection", "requires": ["manual"], "online": true},
         {"name": "ask-for-pdf", "requires": ["report"], "online": false}
